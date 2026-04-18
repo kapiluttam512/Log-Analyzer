@@ -1,10 +1,10 @@
-# 📊 Log Analyzer Tool (Python)
+# Log Analyzer Tool (Python)
 
 A Python-based tool to analyze system logs and extract critical issues like ERROR, WARNING, and CRITICAL events.
 
 ---
 
-## 📌 Features
+## Features
 
 - Parses large log files
 - Filters ERROR, WARNING, CRITICAL logs
@@ -13,7 +13,7 @@ A Python-based tool to analyze system logs and extract critical issues like ERRO
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python
 - Regex
@@ -21,7 +21,7 @@ A Python-based tool to analyze system logs and extract critical issues like ERRO
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Add logs in `sample.log`
 2. Run:
@@ -29,7 +29,7 @@ A Python-based tool to analyze system logs and extract critical issues like ERRO
 
 ---
 
-## 💼 Use Case
+## Use Case
 
 Used in NOC/IT operations to:
 - Quickly identify system issues
@@ -38,6 +38,6 @@ Used in NOC/IT operations to:
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 Kapil Uttam
