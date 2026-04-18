@@ -1,0 +1,6 @@
+INFO: System started successfully
+WARNING: Disk usage is 75%
+ERROR: Failed to connect to database
+INFO: Retrying connection
+CRITICAL: System crash detected
+ERROR: Timeout occurred
